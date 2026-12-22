@@ -1,1 +1,17 @@
 /* Add CSS Styling */
+.numbersODd {
+  background-color: lightcoral;
+  font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+#id2 {
+  font-size: 36px;
+  color: blue;
+}
+.cooler {
+  font-size: 24px;
+}
+#secondId {
+  background-color: lightgreen;
+  font-size: 24px;
+  font-weight: bold;
+}
